@@ -1,0 +1,33 @@
+{
+ "n": 3975,
+ "name": "Fair Split Planner",
+ "function": "financial planner for shared household bills with adjustable goals, deadlines and priorities",
+ "palette": "#fca5a5",
+ "layout": "orbit",
+ "port": 39750,
+ "defaults": [
+  9000.0,
+  1500.0,
+  750.0,
+  12.0
+ ],
+ "result": [
+  7500.0,
+  625.0,
+  10500.0,
+  16.67
+ ],
+ "inputs": [
+  "Goal amount",
+  "Already set aside",
+  "Monthly contribution",
+  "Months until the deadline"
+ ],
+ "outputs": [
+  "Still to set aside",
+  "Monthly amount needed",
+  "Projected at deadline (current pace)",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"60\" cy=\"60\" r=\"44\" fill=\"none\" stroke=\"#fca5a5\" stroke-width=\"8\"/><path d=\"M16 60 H104 M60 16 #fca5a540 38 40 82 60 104 M60 16 #fca5a580 38 80 82 60 104\" fill=\"none\" stroke=\"#fca5a5\" stroke-width=\"5\"/></svg>"
+}
