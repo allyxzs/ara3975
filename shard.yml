@@ -1,0 +1,10 @@
+name: ara3975
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Fair Split Planner — financial planner for shared household bills with adjustable goals, deadlines and priorities (ARA 3975, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3975:
+    main: src/main.cr
